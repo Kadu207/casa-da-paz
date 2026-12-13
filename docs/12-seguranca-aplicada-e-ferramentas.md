@@ -14,7 +14,7 @@ Baseline prático para vulnerabilidades em código, dependências e runtime (sta
 ### SAST
 - TypeScript (`tsc --noEmit`)
 - ESLint
-- Semgrep / Sonar (opcional)
+- Semgrep (opcional)
 
 ### DAST
 - OWASP ZAP em homologação (opcional)
